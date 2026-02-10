@@ -1,0 +1,2 @@
+# Energy-delay-efficient-segmented-approximate-adder-with-smart-chaining
+An Energy-Delay Efficient Segmented Approximate Adder with Smart Chaining is a digital adder architecture designed to reduce power consumption, propagation delay, and hardware complexity by exploiting the error tolerance of approximate computing applications such as image processing, machine learning, signal processing, and multimedia systems.
